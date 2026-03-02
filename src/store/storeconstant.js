@@ -1,0 +1,11 @@
+export const SIGNUP_ACTION 	= "SIGNUP_ACTION for singup page";
+export const LOGIN_ACTION 	= "LOGIN_ACTION for login page";
+export const LOGOUT_ACTION 	= "LOGOUT_ACTION for logout page";
+export const SET_USER_TOKEN_DATA_MUTATION = "Set user token data";
+export const LOADING_SPINNER_SHOW_MUTATION = "Show loading spinner";
+export const GET_USER_TOKEN_GETTER = "[getters] auth user token";
+export const AUTH_ACTION = "[AUTH_ACTION] auth user token";
+export const IS_USER_AUTHENTICATE_GETTER = "is auth user token";
+export const AUTO_LOGIN_ACTION = "AUTO_LOGIN_ACTION is auth user token";
+export const AUTO_LOGOUT_ACTION = "AUTO_LOGOUT_ACTION is auth user token";
+export const SET_AUTO_LOGOUT_MUTATION = "SET_AUTO_LOGOUT_MUTATION is auth user token";
